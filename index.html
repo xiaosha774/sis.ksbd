@@ -3802,7 +3802,7 @@ function renderHeader() {
   const brand = button('', () => navigate('practice'), 'brand');
   const mark = node('span','brand-mark');
   mark.append(icon('book'));
-  brand.append(mark,node('span','','sis.ksbd'));
+  brand.append(mark,node('span','','刷题宝典'));
   const tools = node('div','top-tools');
   tools.append(iconButton('错题与收藏','star',() => navigate('wrong')),iconButton('设置','settings',showSettings));
   const nav = node('nav','subject-bar');
